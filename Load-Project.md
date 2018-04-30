@@ -1,0 +1,1 @@
+Motion profile projects are saved in XML format. You can load them to continue editing them by using the "Load" option in. the "File" menu.

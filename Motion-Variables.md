@@ -1,5 +1,5 @@
 * **Time Step**
-  * The rate at which the control loop on the RoboRio runs
+  * The rate at which the control loop on the roboRIO runs
   * Units are in seconds
 * **Velocity**
   * The max velocity rate your robot is capable of achieving

@@ -1,0 +1,3 @@
+- [Jaci](https://github.com/JacisNonsense/Pathfinder) for the path generation code
+- [Vannaka](https://github.com/vannaka/Motion_Profile_Generator) for the original MP generator
+- [Team Mercury 1089](https://github.com/Mercury1089) for being my team
